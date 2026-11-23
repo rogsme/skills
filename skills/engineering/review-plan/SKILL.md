@@ -64,7 +64,7 @@ For each finding, open what it cites (the file and line, the ticket text, the AD
 - Refine: the concern holds but the proposed change does not fit. Change the plan your way and say why.
 - Reject: the evidence does not hold, the finding contradicts a ticket or a recorded decision (the ADRs `domain.md` names), or it asks for work outside the tickets. Cite what you checked.
 
-Each finding stands or falls on its evidence, however confident the reviewer sounds and whatever the change would cost. A finding without evidence stays unverified until you verify it. Apply a nit when it is cheap, and never let one reshape the plan. A finding that raises a product question the code cannot settle goes to the user as a remaining question.
+Each finding stands or falls on its evidence, however confident the reviewer sounds and whatever the change would cost. A finding without evidence stays unverified until you verify it. A claim about runtime behavior (what waits, deadlocks, runs first or retries) depends on what each session does next, so settle it by a run, with a harness the investigation already built or a cheap reproduction written outside every checkout. When neither exists, the claim stays unverified: state it conditionally wherever the plan uses it, and list it among the plan's unverified surfaces. Apply a nit when it is cheap, and never let one reshape the plan. A finding that raises a product question the code cannot settle goes to the user as a remaining question.
 
 On `RETHINK`, rework the approach when the reviewer's case holds. When it does not, keep the approach and put the reviewer's case in front of the user.
 
