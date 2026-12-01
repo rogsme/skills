@@ -10,7 +10,8 @@ Post this on the lead ticket once the exact-head CI gate passes, reusing an equi
 {the pull request's current review brief}
 
 Agent: {harness, or Unknown}
-Model: {exact model and variant, or Unknown}
+Model: {exact model and variant this run implemented on, or Unknown}
+Model routing: {the plan's routed model and the latest `Model choice:` line on the lead}
 
 ### What I did
 
@@ -50,6 +51,7 @@ Model: {exact model and variant, or Unknown}
 ```
 
 - Write one acceptance-evidence row for every criterion of every member. Name missing evidence and unverified boundaries explicitly instead of leaving a row out, and point every criterion that still needs a person at its numbered human step.
+- With model routing off, drop the `Model routing:` line.
 - With the browser pass off, drop `### Browser pass`. With it on and no visible surface, keep the heading and give the one-line reason.
 
 On each rider, post only a pointer:
